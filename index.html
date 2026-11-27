@@ -277,7 +277,8 @@ canvas.px { image-rendering: pixelated; image-rendering: crisp-edges; }
 .tools { display: flex; flex-wrap: wrap; gap: calc(var(--sp) * 12); align-items: center; }
 .tool { --c: var(--dusk); padding: calc(var(--sp) * 5) calc(var(--sp) * 12); font-size: var(--small); color: var(--bone); }
 .tool:hover:not(:disabled) { color: var(--candle); }
-.tool.ghost { background: none; box-shadow: none; color: var(--stone); text-decoration: underline; text-underline-offset: 3px; margin-left: auto; }
+/* 밝은 바닥(촛불) 위에 놓여도 읽히게 반투명 어두운 바탕을 깐다 */
+.tool.ghost { background: rgba(11, 10, 18, 0.78); box-shadow: none; color: var(--pale); text-decoration: underline; text-underline-offset: 3px; margin-left: auto; }
 .candles { display: flex; gap: calc(var(--sp) * 4); align-items: end; padding: 0 calc(var(--sp) * 6); }
 .candles canvas { width: calc(var(--sp) * 18); height: calc(var(--sp) * 36); }
 
